@@ -1,0 +1,75 @@
+# css selectors.py
+
+CSS_SELECTORS = {
+    "driver_menu": 'mat-nav-list > span:nth-child(5) > a > span',
+    "ManageDRIVERS_menu": 'mat-nav-list > span:nth-child(5) > div > span:nth-child(1) > span > a > span',
+    "Driver_filter_button": 'div.container-fluid.full-open-sidebar.page-content > div > div > div > div > a > i',
+    "add_driver_button": 'button.btn.btn-lg.btn-block.btncolor.fs-14 i.ri-add-circle-fill + span',
+    "driver_name": 'input[formcontrolname="name"]',
+    "employee_id": 'input[id="eid"]',
+    "dateOfBirth": 'input[name="dateOfBirth"]',
+    "selectbirthdate": 'a[class="ui-state-default ng-tns-c123-39 ui-state-active ng-star-inserted"]',
+    "joining_date": 'input[name="joiningDate"]',
+    "selectjoiningdate": 'p-calendar span .ui-datepicker-calendar a.ui-state-highlight',
+    "salary": 'input[formcontrolname="salary"]',
+    "marital_status": 'select[formcontrolname="marital_status"]',
+    "select_maritalstatus": 'option[value="1"]',
+    "gender": 'select[formcontrolname="gender"]',
+    "select_gender": 'select[formcontrolname="gender"] option[value="1"]',
+    "contact_num": 'input[type="text"][placeholder="999999999"]',
+    "email_address": 'input[id="email"]',
+    "password": 'input[id="password"][placeholder="Enter password"][type="password"]',
+    "poi_checkbox": 'input[id="poi"]',
+    "submit_button": 'button[class="btn btn-success btn-round"]',
+    "successful_ok": 'button[class="swal2-confirm swal2-styled"]',
+    "fleet": ':nth-child(3) > .mat-list-item > .mat-list-item-content',
+    "fleet_filter": '.ri-filter-2-fill',
+    "addnewvehicleform": '.btn.btn-lg.btn-primary.btn-block.btncolor.ng-star-inserted',
+
+
+
+    # vehicle allocation
+    "driverVehicle-Allocation_menu": 'mat-nav-list > span:nth-child(5) > div > span:nth-child(5) > span > a > span',
+    "Allocationfilter_button": 'div.container-fluid.full-open-sidebar.page-content > div > div > div > div > a > i',
+    "addAllocation_Button": 'div[class="col-lg-12 pt-8 pb-8 ng-star-inserted"] button[type="button"][class="btn btn-lg btn-primary btn-block btncolor fs-14"]',
+    "vehicle_dropdown": 'span[class="ng-tns-c107-4 ui-dropdown-label ui-inputtext ui-corner-all ui-placeholder ng-star-inserted"]',
+    "select_Vehicle": 'p-dropdownitem li.ui-dropdown-item',
+    "Driver_Dropdown": 'div.ui-multiselect-label-container span.ui-multiselect-label',
+    "choose_driver": 'ul[role="listbox"]',
+    "start_date": 'input[placeholder="MM/DD/YYYY"][name="joiningDate"]',
+    "select_startdate": 'td.ui-datepicker-today a.ui-state-default',
+    "end_date": 'input[placeholder="MM/DD/YYYY"][name="endDate"]',
+    "select_enddate": '',
+    "submit_button": 'button[class="btn btn-success btn-round btn-block1"]',
+    "successful_ok": 'button[class="swal2-confirm swal2-styled"]',
+
+    # Route addition
+    "Route&Dispatch": 'mat-nav-list > span:nth-child(4) > a > span',
+    "routeservice": 'a[class="mat-list-item mat-focus-indicator"][id="route-service"]',
+    "routefilter_button": 'div.container-fluid.full-open-sidebar.page-content > div > div > div > div > a > i',
+    "addroute_Button": 'div.popover-body > div > button[data-toggle="modal"]',
+    "routename": 'input[formcontrolname="name"]',
+    "traffic awareness_dropdown": 'select[formcontrolname="trafic_awareness"]',
+    "select_Trafficawareness": 'option[value="TRAFFIC_AWARE"]',
+    "orign": 'input[formcontrolname="origin"]',
+    "destination": 'input[formcontrolname="destinations"]',
+    "addstop": 'button.btn.btn-primary.ng-star-inserted > span[aria-hidden="true"]',
+    "stop1": 'input[formcontrolname="intermediates"][placeholder="Enter a location"]',
+    "calculateroute": 'div [class="col-sm-2 mb-10 ng-star-inserted"] button.btn.btn-primary> span[aria-hidden="true"]',
+    "submit_button": 'button[form="routeFormID"]',
+    "successful_ok": 'button[class="swal2-confirm swal2-styled"]',
+
+    "Dispatch": 'a[class="mat-list-item mat-focus-indicator"][id="dispatch"]',
+    "selectVehicle_dropdown": 'p-dropdown[placeholder="Select Vehicle"]',
+    "vehicleSelection": 'ul > p-dropdownitem > li',
+    "Dispatch_button": 'button[data-toggle="modal"][class="label label-success"]',
+    "Route_Dropdown": 'select[formcontrolname="route_id"]',
+    "select_route": 'option[class="ng-star-inserted"]',
+    "selectDate": 'input[placeholder="MM/DD/YYYY HH:MM AM/PM"][type="text"]',
+    "todaydate": '.flatpickr-calendar .flatpickr-day.today',
+    "submit_button": 'button[form="routeFormID"]',
+    "successful_ok": 'button[class="swal2-confirm swal2-styled"]',
+
+
+
+}
